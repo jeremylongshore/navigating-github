@@ -112,7 +112,7 @@ Read `${CLAUDE_SKILL_DIR}/references/learning-curriculum.md` for the full curric
 **Advanced track:**
 - "teach me rebase" → **Rebase vs Merge** — interactive rebase, squash, clean history
 - "teach me CI/CD" / "github actions" → **GitHub Actions** — write a workflow, watch it run
-- "how do code review apps work" → **Review Ecosystem** — CodeRabbit, Copilot Review, and the ecosystem (read `${CLAUDE_SKILL_DIR}/references/github-review-apps.md`)
+- "how do code review apps work" → **Review Ecosystem** — Copilot Review, CodeQL, and the ecosystem (read `${CLAUDE_SKILL_DIR}/references/github-review-apps.md`)
 
 After each lesson: summarize what was learned (2-3 bullets), give a small challenge to try solo, suggest the next lesson.
 
@@ -191,5 +191,5 @@ is needed.
 - `${CLAUDE_SKILL_DIR}/references/skill-assessment-guide.md` — adaptive behavior matrix with level-up and level-down signals
 - `${CLAUDE_SKILL_DIR}/references/safety-rules.md` — branch protection, secret detection, destructive operation guards
 - `${CLAUDE_SKILL_DIR}/references/error-recovery-playbook.md` — conflict resolution, auth repair, detached HEAD, rebase recovery
-- `${CLAUDE_SKILL_DIR}/references/github-review-apps.md` — CodeRabbit, Copilot Review, Greptile, CodeQL, Qodo
+- `${CLAUDE_SKILL_DIR}/references/github-review-apps.md` — Copilot Review, Greptile, CodeQL, Qodo
 - `${CLAUDE_SKILL_DIR}/references/claude-github-platforms.md` — platform capabilities across Claude Code, Cursor, Windsurf, and others

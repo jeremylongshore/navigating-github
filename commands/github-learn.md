@@ -76,7 +76,7 @@ Present via `AskUserQuestion`:
 > **Advanced**
 > 7. Rebase vs Merge — interactive rebase, squash, clean history
 > 8. GitHub Actions — write a CI workflow, watch it run
-> 9. Code Review Apps — CodeRabbit, Copilot Review, and the ecosystem
+> 9. Code Review Apps — Copilot Review, CodeQL, and the ecosystem
 
 **Specific lesson:** Read
 `${CLAUDE_PLUGIN_ROOT}/skills/navigating-github/references/learning-curriculum.md`

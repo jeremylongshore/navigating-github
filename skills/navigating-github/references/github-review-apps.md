@@ -14,6 +14,11 @@ Before adding an AI reviewer:
 4. Document ownership and review expectations in `CODEOWNERS`, `AGENTS.md`, or
    repository instructions as appropriate.
 
+Independent code review is mandatory, performed by approved coding agents and
+appropriate independent engineering specialists, with existing CI, security
+scanning, acceptance gates and merge controls intact. Do not add another
+third-party automated review service without explicit owner authorization.
+
 ## Current review categories
 
 ### GitHub Copilot code review
@@ -33,8 +38,8 @@ confirm the workflow passes on a representative pull request.
 
 ### Third-party GitHub Apps
 
-CodeRabbit, Greptile, and Qodo offer pull-request review integrations. Treat each
-installation as an authorization decision:
+Some vendors (for example Greptile or Qodo) offer pull-request review
+integrations. Treat each installation as an authorization decision:
 
 - inspect requested repository and organization permissions;
 - scope installation to the smallest repository set;
@@ -69,6 +74,5 @@ explicit user authorization.
 - [About GitHub Copilot code review](https://docs.github.com/en/copilot/concepts/agents/code-review)
 - [Configure GitHub Copilot code review](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review)
 - [CodeQL code-quality analysis](https://docs.github.com/en/code-security/reference/code-quality/codeql-detection)
-- [CodeRabbit documentation](https://docs.coderabbit.ai/)
 - [Greptile documentation](https://docs.greptile.com/)
 - [Qodo code review documentation](https://docs.qodo.ai/code-review)
