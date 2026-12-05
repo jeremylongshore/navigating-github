@@ -280,12 +280,12 @@ jobs:
 **Concepts covered:**
 - The ecosystem of automated review tools
 - How they integrate with GitHub's PR workflow
-- Setting up CodeRabbit or similar tool on a repo
+- Native gates (CI, CodeQL, Copilot code review) versus third-party apps
 - Reading and acting on automated review comments
 
 **Hands-on exercise:**
-1. Install a review app (CodeRabbit recommended) on a test repo
-2. Create a PR and observe the automated review
+1. On a test repo, open a PR and note existing CI and security checks
+2. Request GitHub Copilot code review (if available) or inspect CodeQL findings
 3. Compare automated feedback with what a human reviewer would say
 
 ---

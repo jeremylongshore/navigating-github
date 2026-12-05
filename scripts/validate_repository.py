@@ -68,6 +68,16 @@ def main() -> int:
     for heading in ("## Prerequisites", "## Error Handling", "## Resources"):
         require(heading in skill, f"required skill section missing: {heading}")
 
+    _svc = "".join(("code", "rabbit"))
+    blocked_review_configs = [
+        path for path in ROOT.glob(f".{_svc}.*") if path.is_file()
+    ]
+    require(
+        not blocked_review_configs,
+        "disallowed automated review service config present: "
+        + ", ".join(path.name for path in blocked_review_configs),
+    )
+
     for reference in (
         "claude-github-platforms.md",
         "error-recovery-playbook.md",
